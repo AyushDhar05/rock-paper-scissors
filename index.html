@@ -3,15 +3,43 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <script src="script.js"></script>
+    <title>🪨 🆚 📄  🆚 ✂️</title>
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+    <div class="main">
+        <div class="comp">
+            <div class="compChc">
+                Hi :D
+            </div>
+            <div class="compPrfl">
+                <div class="compScr"> Computer Score : 0</div>
+                <div class="compImg"><img src="images/computer-pic.png" alt="computer-pic" height="200px" width="200px"></div>
+            </div>
+        </div>
 
-    <script>
+        <div class="vs">
+            <!-- <p>Wanna Play?</p> -->
+        </div>
         
-        playGame();
-    </script>
-    
+        <div class="human">
+            <div class="humPrfl">
+                <div class="humImg">
+                    <img src="images/human-pic.png" alt="human-photo" height="300px" width="300px">
+                </div>
+                <p class="humScr">Player Score: 0</p>
+            </div>
+            <div class="humChc">
+                <div class="texts">Wanna Play? First to 5 Points Wins! </div>
+                <div class="buttons">
+                    <button type="button" id="rock"><img src="images/rock.jpeg" alt="rock-img"></button>
+                    <button type="button" id="paper"><img src="images/paper.jpeg" alt="paper-img"></button>
+                    <button type="button" id="scissors"><img src="images/scissors.jpeg" alt="scissors-img"></button>
+                </div>
+            </div>
+        </div>
+    </div>
 </body>
+
 </html>

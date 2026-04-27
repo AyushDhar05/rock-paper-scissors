@@ -1,0 +1,131 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+
+body {
+    background-color: aquamarine;
+    /* border: 10px solid blue; */
+}
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+.main {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.comp {
+    flex: 2 1;
+    display: flex;
+    justify-content: space-around;
+}
+
+.compChc {
+    flex: 2 1 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bolder;
+    font-size: xx-large;
+}
+
+.compPrfl {
+    flex: 1 1 auto;
+
+    display: flex;
+    flex-direction: column;
+    margin: 30px;
+    /* border: 5px solid red; */
+    align-items: center;
+}
+
+.compScr {
+    font-family: fantasy;
+    font-weight: bolder;
+    font-size: xx-large;
+    margin-bottom: 10px;
+}
+.compImg img{
+    border-radius: 10%;
+    border: 10px double red;
+}
+
+.vs {
+    flex: 0 0 auto;
+    height: 90px;
+    background-image: url(images/vs2.png);
+    background-position: center;
+    background-size: 90px 90px;
+}
+
+
+.human {
+    flex: 3 1;
+
+    display: flex;
+    justify-content: space-around;
+}
+
+.humPrfl {
+    flex: 1 1 auto;
+
+    display: flex;
+    flex-direction: column;
+    margin: 30px;
+    /* border: 5px solid red; */
+    align-items: center;
+}
+
+.humImg img{
+    border-radius: 10%;
+    border: 10px double blue;
+}
+
+.humScr {
+    /* margin: 30px; */
+    font-family: fantasy;
+    font-weight: bolder;
+    font-size: xx-large;
+}
+
+.humChc {
+    flex: 2 1 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.texts {
+    flex: 1 1 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: fantasy;
+    font-weight: bolder;
+    font-size: xxx-large;
+}
+
+.buttons {
+    flex: 2 1;
+    display: flex;
+    gap: 60px;
+}
+
+#rock , #paper, #scissors {
+    cursor: pointer;
+    height: 150px;
+    width: 150px;
+    /* padding: 0; */
+}
+
+#rock img, #paper img, #scissors img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
